@@ -1,0 +1,26 @@
+{
+  "name": "uwazi-chain-backend",
+  "version": "1.0.0",
+  "description": "UwaziChain backend API — Node.js + Express + PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start":   "node server.js",
+    "dev":     "nodemon server.js",
+    "db:init": "node db/init.js",
+    "db:seed": "node db/seed.js"
+  },
+  "dependencies": {
+    "axios":        "^1.6.0",
+    "bcrypt":       "^5.1.1",
+    "cors":         "^2.8.5",
+    "dotenv":       "^16.3.1",
+    "express":      "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer":       "^1.4.5-lts.1",
+    "pg":           "^8.11.3",
+    "uuid":         "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
